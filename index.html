@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Warrior — Support &amp; Contact</title>
+  <style>
+    :root {
+      --bg: #090b14;
+      --panel: #13192d;
+      --border: #4a5a7e;
+      --gold: #f5b536;
+      --gold-hi: #fff099;
+      --cyan: #62e2ff;
+      --emerald: #3eb874;
+      --text: #e6eefc;
+      --muted: #98abc9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: radial-gradient(circle at top, #182240 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-hi);
+      text-shadow: 2px 2px 0 #070810;
+    }
+    .lang-btn {
+      background: var(--panel);
+      color: var(--cyan);
+      border: 2px solid var(--border);
+      padding: 6px 12px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .card {
+      background: linear-gradient(180deg, #1a223b 0%, var(--panel) 100%);
+      border: 2px solid var(--border);
+      box-shadow: 0 0 0 2px #070810, 0 12px 30px rgba(0, 0, 0, 0.45);
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    h1, h2 {
+      margin: 0 0 10px;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+    }
+    h1 { font-size: 1.4rem; }
+    h2 { font-size: 1.05rem; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 16px;
+      font-weight: 700;
+      border: 2px solid var(--gold);
+      background: #222d4f;
+      color: var(--gold-hi);
+      box-shadow: 2px 2px 0 #070810;
+    }
+    .btn.secondary {
+      border-color: var(--emerald);
+      color: #9ef5ba;
+    }
+    details {
+      border-top: 1px solid #263252;
+      padding: 12px 0;
+    }
+    details:first-of-type { border-top: none; }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text);
+    }
+    details p {
+      margin: 8px 0 0;
+      font-size: 0.92rem;
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--cyan); }
+    [data-lang="tr"] { display: none; }
+    body.tr [data-lang="en"] { display: none; }
+    body.tr [data-lang="tr"] { display: block; }
+    body.tr span[data-lang="tr"], body.tr a[data-lang="tr"] { display: inline-block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">⚔ WATCH WARRIOR</div>
+      <button class="lang-btn" id="langToggle" type="button">TR / EN</button>
+    </div>
+
+    <section class="card">
+      <h1 data-lang="en">Support &amp; Feedback</h1>
+      <h1 data-lang="tr">Destek &amp; İletişim</h1>
+
+      <p data-lang="en">
+        Watch Warrior is a standalone 16-bit pixel-art fitness RPG for Apple Watch.
+        Have a question, bug report, or feature idea? Reach out directly by email.
+      </p>
+      <p data-lang="tr">
+        Watch Warrior, Apple Watch için bağımsız bir 16-bit pixel-art hareket RPG oyunudur.
+        Soru, hata bildirimi veya önerilerin için doğrudan e-posta ile ulaşabilirsin.
+      </p>
+
+      <div class="cta-row">
+        <!-- Update kolcayhan1@gmail.com with your real support email -->
+        <a class="btn" data-lang="en" href="mailto:kolcayhan1@gmail.com?subject=Watch%20Warrior%20Support&body=watchOS%20Version:%0AApple%20Watch%20Model:%0A%0ADescribe%20your%20feedback%20or%20issue:%0A">
+          ✉ Email Support
+        </a>
+        <a class="btn" data-lang="tr" href="mailto:kolcayhan1@gmail.com?subject=Watch%20Warrior%20Destek&body=watchOS%20Sürümü:%0AApple%20Watch%20Modeli:%0A%0AGeri%20bildirimin%20veya%20sorunun:%0A">
+          ✉ E-posta Gönder
+        </a>
+        <a class="btn secondary" href="privacy.html">
+          <span data-lang="en">🛡 Privacy Policy</span>
+          <span data-lang="tr">🛡 Gizlilik Politikası</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-lang="en">Frequently Asked Questions</h2>
+      <h2 data-lang="tr">Sık Sorulan Sorular</h2>
+
+      <details open>
+        <summary data-lang="en">How do Activity Rings level up my warrior?</summary>
+        <summary data-lang="tr">Activity Ring'ler savaşçımı nasıl seviye atlatıyor?</summary>
+        <p data-lang="en">
+          Every 25% of combined Move, Exercise, and Stand ring progress levels up your hero (+1 Level; closing all 3 rings reaches Lv.13 and keeps scaling). Move boosts ATK, Exercise boosts HP, Stand boosts DEF, and daily steps boost CRIT. Daily level, stats, and wave reset fresh every morning while your Records and Bestiary stay permanent.
+        </p>
+        <p data-lang="tr">
+          Move, Exercise ve Stand halkalarının toplamındaki her %25 ilerleme kahramanına +1 Level kazandırır (3 halka kapanınca Sv.13 ve üzeri devam eder). Move → ATK, Exercise → HP, Stand → DEF ve adımlar → CRIT artırır. Her yeni günde level, günlük statlar ve dalga sıfırlanır; Rekorlar ve Bestiary kalıcı kalır.
+        </p>
+      </details>
+
+      <details>
+        <summary data-lang="en">How do I keep Watch Warrior visible when I raise my wrist?</summary>
+        <summary data-lang="tr">Bileğimi kaldırdığımda Watch Warrior nasıl ekranda kalır?</summary>
+        <p data-lang="en">
+          On your Apple Watch open Settings → General → Return to Clock → scroll down to Watch Warrior → choose Custom → After 1 Hour. You can also add Watch Warrior to your watch face as a Complication or Smart Stack widget.
+        </p>
+        <p data-lang="tr">
+          Apple Watch'ta Ayarlar → Genel → Saate Dön → aşağıda Watch Warrior'ı seç → Özel → 1 Saat Sonra seçeneğini açabilirsin. Ayrıca kadranına Komplikasyon veya Akıllı Gruplama kartı olarak da ekleyebilirsin.
+        </p>
+      </details>
+
+      <details>
+        <summary data-lang="en">Why isn't my weather or Activity Rings updating?</summary>
+        <summary data-lang="tr">Hava durumu veya Aktivite Halkalarım neden güncellenmiyor?</summary>
+        <p data-lang="en">
+          Open the Hero tab → tap "Connect Health" to grant read-only HealthKit access. For live weather biomes, ensure Location access is enabled for Watch Warrior in Apple Watch Settings → Privacy &amp; Security, then tap "Refresh Weather" in World &amp; Settings.
+        </p>
+        <p data-lang="tr">
+          Kahraman sekmesinden "Sağlığı Bağla" butonuna dokunarak salt okunur HealthKit izni verebilirsin. Canlı hava durumu biyomları için Apple Watch Ayarlar → Gizlilik ve Güvenlik üzerinden konum izninin açık olduğundan emin ol ve Dünya &amp; Ayarlar ekranından "Havayı Yenile"ye dokun.
+        </p>
+      </details>
+    </section>
+
+    <footer>
+      <p>
+        Watch Warrior · Standalone watchOS App ·
+        <a href="mailto:kolcayhan1@gmail.com">kolcayhan1@gmail.com</a> ·
+        <a href="privacy.html">Privacy Policy</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('langToggle');
+    if (navigator.language && navigator.language.toLowerCase().startsWith('tr')) {
+      document.body.classList.add('tr');
+    }
+    btn.addEventListener('click', () => document.body.classList.toggle('tr'));
+  </script>
+</body>
+</html>
